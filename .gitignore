@@ -1,0 +1,25 @@
+# Generated data (regenerate by running the pipeline)
+data/raw/*.csv
+data/bronze/*/
+data/silver/*/
+data/gold/*/
+data/quarantine/*/
+
+# Logs
+logs/*.log
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
